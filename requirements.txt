@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+aiohttp
+google-adk
+watchdog
+jinja2
+tqdm
+pytest
+pytest-asyncio
+python-dotenv
+httpx
